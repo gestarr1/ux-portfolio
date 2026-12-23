@@ -332,45 +332,6 @@ h1.hero-headline {
   line-height: 1.65;
 }
 
-/* ── MARQUEE ─────────────────────────────────────── */
-.marquee-wrap {
-  background: var(--gray-50);
-  border-top: 1px solid var(--gray-200);
-  border-bottom: 1px solid var(--gray-200);
-  padding: 18px 0;
-  overflow: hidden;
-}
-
-.marquee-track {
-  display: flex;
-  gap: 56px;
-  width: max-content;
-  animation: scroll 28s linear infinite;
-}
-
-@keyframes scroll {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
-}
-
-.marquee-item {
-  font-size: 13px;
-  font-weight: 500;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--text-muted);
-  white-space: nowrap;
-  display: flex;
-  align-items: center;
-  gap: 56px;
-}
-
-.marquee-item::after {
-  content: '·';
-  font-size: 18px;
-  color: var(--gray-300);
-}
-
 /* ── SECTION SHARED ──────────────────────────────── */
 section.pad { padding: 100px var(--gutter); }
 
@@ -960,7 +921,7 @@ footer {
       Hello, I'm <span class="grad-text"><em>Greg.</em></span>
     </h1>
     <p class="hero-sub">
-      I'm a UX designer who specializes in modernizing enterprise platforms. With 15+ years of experience across product design and client services, I bring a unique perspective to creating products that help people communicate, make better decisions and work smarter at scale.
+      I'm a senior product designer who specializes in creating modern platforms that put agentic and contextual AI to work.
     </p>
   </div>
 
@@ -975,47 +936,22 @@ footer {
 <div class="exploring-strip">
   <div class="exploring-strip-inner">
     <div class="exploring-strip-header">
-      <span class="exploring-strip-label">Currently Exploring</span>
+      <span class="exploring-strip-label">Focus Areas</span>
     </div>
     <div class="exploring-strip-items">
       <div class="exploring-card">
         <div class="exploring-card-title">Agentic AI</div>
-        <p class="exploring-card-desc">Focused on the interaction patterns, decision points, and trust signals that make agentic experiences feel controllable. Designing for AI that acts, not just responds.</p>
+        <p class="exploring-card-desc">Interaction patterns, decision points, and trust signals that make agentic experiences feel controllable. Designing for AI that acts, not just responds.</p>
       </div>
       <div class="exploring-card">
-        <div class="exploring-card-title">Conversational UX</div>
+        <div class="exploring-card-title">Contextual AI</div>
+        <p class="exploring-card-desc">AI-powered features that make work more efficient by embedding them directly into the UI so they're contextual and available at the point of need.</p>
+      </div>
+      <div class="exploring-card">
+        <div class="exploring-card-title">Human-AI Interaction</div>
         <p class="exploring-card-desc">How tone, guardrails and error states set the right expectations and shape the experience when interacting with an AI agent.</p>
       </div>
-      <div class="exploring-card">
-        <div class="exploring-card-title">AI-Assisted Workflows</div>
-        <p class="exploring-card-desc">AI-powered features make work more efficient without becoming the destination. Embedding them directly into the workflow so they're contextual and available at the point of need.</p>
-      </div>
     </div>
-  </div>
-</div>
-
-<!-- MARQUEE -->
-<div class="marquee-wrap">
-  <div class="marquee-track">
-    <span class="marquee-item">Product Strategy</span>
-    <span class="marquee-item">Scalability</span>
-    <span class="marquee-item">Design Systems</span>
-    <span class="marquee-item">Agentic Workflows</span>
-    <span class="marquee-item">Contextual AI</span>
-    <span class="marquee-item">User Research</span>
-    <span class="marquee-item">Analytics</span>
-    <span class="marquee-item">Data Visualization</span>
-    <span class="marquee-item">Systems Thinking</span>
-    <!-- duplicate for seamless loop -->
-    <span class="marquee-item">Product Strategy</span>
-    <span class="marquee-item">Scalability</span>
-    <span class="marquee-item">Design Systems</span>
-    <span class="marquee-item">Agentic Workflows</span>
-    <span class="marquee-item">Contextual AI</span>
-    <span class="marquee-item">User Research</span>
-    <span class="marquee-item">Analytics</span>
-    <span class="marquee-item">Data Visualization</span>
-    <span class="marquee-item">Systems Thinking</span>
   </div>
 </div>
 
@@ -1105,9 +1041,9 @@ footer {
         <p class="tentry-blurb">I joined PubMatic in spring 2025 to work on Activate, their buy side platform. My main responsibilities were researching and designing features and workflows for programmatic traders and media buyers. As our team moved towards agentic workflows and AI integration, my focus shifted to enabling the platform for these new capabilities.</p>
         <div class="tentry-highlights">
           <div class="tentry-highlights-label">Contributions</div>
+          <div class="highlight"><span class="highlight-dot"></span>Shipped 90+ features and improvements that doubled active users from 685 to 1,500+ and increased engagement per user 10x</div>
           <div class="highlight"><span class="highlight-dot"></span>Designed agentic AI experiences, including full-screen and contextual interactions, that cut deal creation and media buying time by 83%</div>
           <div class="highlight"><span class="highlight-dot"></span>Wrote guidelines for using AI in the design process, saving designers 3 hours of work each week</div>
-          <div class="highlight"><span class="highlight-dot"></span>Built buyer profiles from Amplitude and Fullstory data to track behavior, feature adoption and usage trends</div>
         </div>
       </div>
 
@@ -1125,7 +1061,7 @@ footer {
           <div class="tentry-highlights-label">Contributions</div>
           <div class="highlight"><span class="highlight-dot"></span>Led the 0 to 1 design of Ironlight's exchange platform for tokenized assets, defining its core UX and product experience</div>
           <div class="highlight"><span class="highlight-dot"></span>Built dashboards and interfaces for tracking liquidity, investment performance and fund information</div>
-          <div class="highlight"><span class="highlight-dot"></span>Turned early brand elements into a design system and rules for using it</div>
+          <div class="highlight"><span class="highlight-dot"></span>Turned early brand elements into a design system and ruleset for its usage</div>
         </div>
       </div>
 
